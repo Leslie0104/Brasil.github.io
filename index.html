@@ -9,14 +9,14 @@
 </head>
 
 <body>
-    <header>
+    <header id="top">
         <div class="logo">
             <img src="images/logo.png" alt="Logo de Brasil">
         </div>
 
         <nav>
             <ul id="menu">
-                <li><a href="#">Inicio</a></li>
+                <li><a href="#top">Inicio</a></li>
                 <li class="dropdown">
                     <a href="#servicios" class="dropdown-toggle">Rincones de Brasil</a>
                     <div class="dropdown-content">
@@ -25,8 +25,8 @@
                         <a href="#servicio3">Brasilia</a>
                     </div>
                 </li>
-                <li><a href="#">Cultura</a></li>
-                <li><a href="#">Contacto</a></li>
+                <li><a href="#cultura">Cultura</a></li>
+                <li><a href="#contactanos">Contacto</a></li>
                 <li>
                     <div class="idioma">
                         <select id="idioma-select" name="idioma" aria-label="Seleccionar idioma"
@@ -40,7 +40,7 @@
         </nav>
     </header>
 
-    <!-- Banner Principal -->
+    <!-- Contenido Principal -->
     <main>
         <section class="banner">
             <div class="banner-content" id="banner-content">
@@ -107,17 +107,234 @@
             <div class="tarjetas">
                 <div class="tarjeta">
                     <img src="images/Feijoada.png" alt="Plato tradicional brasileño de feijoada">
-                    <a href="#" class="btn">Gastronomía</a>
+                    <a href="#cultura" class="btn">Gastronomía</a>
                 </div>
                 <div class="tarjeta">
                     <img src="images/Desfiles 2.jpg" alt="Carroza y bailarines en desfile de carnaval">
-                    <a href="#" class="btn">Desfiles</a>
+                    <a href="#cultura" class="btn">Desfiles</a>
                 </div>
                 <div class="tarjeta">
                     <img src="images/Musica 2.jpg" alt="Músicos tocando instrumentos de samba">
-                    <a href="#" class="btn">Música</a>
+                    <a href="#cultura" class="btn">Música</a>
                 </div>
             </div>
+        </section>
+
+        <!-- SECCIÓN: RINCONES DE BRASIL -->
+        <section id="servicios" class="rincones-section">
+            <h2 data-i18n="r.title">RINCONES DE BRASIL</h2>
+
+            <!-- Río de Janeiro -->
+            <article id="servicio1" class="ciudad-bloque reveal">
+                <h3 data-i18n="rio.title">Río de Janeiro – La ciudad maravillosa</h3>
+                <p class="lead" data-i18n="rio.lead">Bienvenido a Río de Janeiro, una de las ciudades más fascinantes de
+                    Brasil.</p>
+                <p data-i18n="rio.p1">Río de Janeiro es mundialmente reconocida por sus hermosas playas, montañas,
+                    paisajes naturales y ambiente alegre. Es un destino donde la naturaleza y la cultura se unen para
+                    ofrecer experiencias inolvidables.</p>
+                <p data-i18n="rio.p2">Entre sus lugares más icónicos se encuentra el Cristo Redentor, una de las siete
+                    maravillas del mundo moderno, ubicado en la cima del cerro Corcovado. También destaca el Pan de
+                    Azúcar, que ofrece vistas impresionantes de la ciudad.</p>
+
+                <h4 data-i18n="lugares">Atractivos turísticos destacados</h4>
+                <div class="lugares">
+                    <div class="lugar">
+                        <img src="images/rincones/cristo-redentor.jpg"
+                            alt="Vista panorámica del Cristo Redentor en la cima del cerro Corcovado, Río de Janeiro"
+                            data-i18n-alt="rio.l1.alt" width="1024" height="683" loading="lazy" decoding="async">
+                        <h5 data-i18n="rio.l1">Cristo Redentor</h5>
+                        <p data-i18n="rio.l1d">Un símbolo de Brasil y uno de sus monumentos más conocidos.</p>
+                    </div>
+                    <div class="lugar">
+                        <img src="images/rincones/playa-de-copacabana.jpg"
+                            alt="Vista aérea de la Playa de Copacabana, su paseo marítimo y el mar azul en Río de Janeiro"
+                            data-i18n-alt="rio.l2.alt" width="1146" height="746" loading="lazy" decoding="async">
+                        <h5 data-i18n="rio.l2">Playa de Copacabana</h5>
+                        <p data-i18n="rio.l2d">Famosa por su arena, su paseo marítimo y su animado ambiente turístico.
+                        </p>
+                    </div>
+                    <div class="lugar">
+                        <img src="images/rincones/pan-de-azucar.jpg"
+                            alt="Teleférico hacia el cerro Pan de Azúcar al atardecer sobre la bahía de Río de Janeiro"
+                            data-i18n-alt="rio.l3.alt" width="1200" height="1600" loading="lazy" decoding="async">
+                        <h5 data-i18n="rio.l3">Pan de Azúcar</h5>
+                        <p data-i18n="rio.l3d">Una montaña que ofrece una hermosa vista panorámica.</p>
+                    </div>
+                    <div class="lugar">
+                        <img src="images/rincones/escalera-selaron.jpg"
+                            alt="Escaleras de Selarón decoradas con coloridos azulejos y mosaicos en Río de Janeiro"
+                            data-i18n-alt="rio.l4.alt" width="1200" height="1800" loading="lazy" decoding="async">
+                        <h5 data-i18n="rio.l4">Escaleras de Selarón</h5>
+                        <p data-i18n="rio.l4d">Una colorida obra de arte decorada con miles de azulejos.</p>
+                    </div>
+                </div>
+
+                <h4 data-i18n="cultura">Cultura y tradiciones</h4>
+                <p data-i18n="rio.c">Río de Janeiro es famosa por sus celebraciones de Carnaval, sus escuelas de samba y
+                    su música tradicional. La alegría, el baile y el color forman parte de la identidad de esta ciudad
+                    maravillosa.</p>
+                <p class="lema" data-i18n="rio.lema">Río de Janeiro: un lugar donde la naturaleza, la música y la
+                    alegría se encuentran.</p>
+            </article>
+
+            <!-- São Paulo -->
+            <article id="servicio2" class="ciudad-bloque reveal">
+                <h3 data-i18n="sp.title">São Paulo – Modernidad y cultura</h3>
+                <p class="lead" data-i18n="sp.lead">Descubre São Paulo, una ciudad donde la modernidad y la cultura se
+                    encuentran.</p>
+                <p data-i18n="sp.p1">São Paulo es la ciudad más poblada de Brasil y uno de los centros económicos y
+                    culturales más importantes de América Latina. Es conocida por sus enormes edificios, espacios
+                    culturales, museos y diversidad gastronómica.</p>
+                <p data-i18n="sp.p2">Esta ciudad representa una mezcla de culturas y tradiciones de diferentes partes
+                    del mundo, lo que la convierte en un lugar lleno de contrastes y experiencias.</p>
+
+                <h4 data-i18n="lugares">Atractivos turísticos destacados</h4>
+                <div class="lugares">
+                    <div class="lugar">
+                        <img src="images/rincones/avenida-paulista.jpg"
+                            alt="Vista de la Avenida Paulista rodeada de rascacielos y edificios en São Paulo"
+                            data-i18n-alt="sp.l1.alt" width="1080" height="1350" loading="lazy" decoding="async">
+                        <h5 data-i18n="sp.l1">Avenida Paulista</h5>
+                        <p data-i18n="sp.l1d">Una de las avenidas más importantes de la ciudad, rodeada de edificios,
+                            museos y centros culturales.</p>
+                    </div>
+                    <div class="lugar">
+                        <img src="images/rincones/parque-ibirapuera.jpg"
+                            alt="Lago con fuentes y áreas verdes del Parque Ibirapuera en São Paulo"
+                            data-i18n-alt="sp.l2.alt" width="960" height="635" loading="lazy" decoding="async">
+                        <h5 data-i18n="sp.l2">Parque Ibirapuera</h5>
+                        <p data-i18n="sp.l2d">Un espacio natural ideal para disfrutar de actividades al aire libre.</p>
+                    </div>
+                    <div class="lugar">
+                        <img src="images/rincones/masp.jpg"
+                            alt="Edificio del Museo de Arte de São Paulo (MASP) con sus características columnas rojas"
+                            data-i18n-alt="sp.l3.alt" width="1200" height="1501" loading="lazy" decoding="async">
+                        <h5 data-i18n="sp.l3">Museo de Arte de São Paulo (MASP)</h5>
+                        <p data-i18n="sp.l3d">Reconocido por su arquitectura y sus importantes colecciones de arte.</p>
+                    </div>
+                    <div class="lugar">
+                        <img src="images/rincones/beco-do-batman.jpg"
+                            alt="Callejón empedrado de Beco do Batman cubierto de coloridos murales de arte urbano en São Paulo"
+                            data-i18n-alt="sp.l4.alt" width="800" height="600" loading="lazy" decoding="async">
+                        <h5 data-i18n="sp.l4">Beco do Batman</h5>
+                        <p data-i18n="sp.l4d">Famoso por sus coloridos murales y arte callejero.</p>
+                    </div>
+                </div>
+
+                <h4 data-i18n="cultura">Cultura y tradiciones</h4>
+                <p data-i18n="sp.c">São Paulo cuenta con una gran riqueza cultural. Su gastronomía incluye platos de
+                    diferentes regiones de Brasil y del mundo. También es conocida por sus festivales, exposiciones de
+                    arte, teatros y expresiones musicales.</p>
+                <p class="lema" data-i18n="sp.lema">São Paulo: una ciudad donde cada rincón cuenta una historia
+                    diferente.</p>
+            </article>
+
+            <!-- Brasília -->
+            <article id="servicio3" class="ciudad-bloque reveal">
+                <h3 data-i18n="br.title">Brasília – La capital moderna</h3>
+                <p class="lead" data-i18n="br.lead">Conoce Brasília, una ciudad moderna que representa la historia y el
+                    desarrollo de Brasil.</p>
+                <p data-i18n="br.p1">Brasília es la capital de Brasil, inaugurada el 21 de abril de 1960. Es conocida
+                    por su arquitectura moderna, amplias avenidas y diseño urbano único.</p>
+                <p data-i18n="br.p2">La ciudad fue diseñada por el urbanista Lúcio Costa y cuenta con importantes obras
+                    arquitectónicas del reconocido arquitecto Oscar Niemeyer. Su diseño es tan especial que fue
+                    declarada Patrimonio de la Humanidad por la UNESCO en 1987.</p>
+
+                <h4 data-i18n="lugares">Atractivos turísticos destacados</h4>
+                <div class="lugares">
+                    <div class="lugar">
+                        <img src="images/rincones/catedral-brasilia.jpg"
+                            alt="Catedral Metropolitana de Brasília con sus columnas blancas y vitrales azules reflejada en el agua"
+                            data-i18n-alt="br.l1.alt" width="1080" height="1351" loading="lazy" decoding="async">
+                        <h5 data-i18n="br.l1">Catedral Metropolitana de Brasília</h5>
+                        <p data-i18n="br.l1d">Una impresionante edificación con arquitectura moderna y original.</p>
+                    </div>
+                    <div class="lugar">
+                        <img src="images/rincones/congreso-nacional.jpg"
+                            alt="Vista aérea del edificio del Congreso Nacional de Brasil con sus dos torres y cúpulas en Brasília"
+                            data-i18n-alt="br.l2.alt" width="747" height="746" loading="lazy" decoding="async">
+                        <h5 data-i18n="br.l2">Congreso Nacional</h5>
+                        <p data-i18n="br.l2d">Uno de los edificios más representativos del país.</p>
+                    </div>
+                    <div class="lugar">
+                        <img src="images/rincones/plaza-tres-poderes.jpg"
+                            alt="Escultura Los Candangos en la Plaza de los Tres Poderes frente al Palacio del Planalto en Brasília"
+                            data-i18n-alt="br.l3.alt" width="768" height="432" loading="lazy" decoding="async">
+                        <h5 data-i18n="br.l3">Plaza de los Tres Poderes</h5>
+                        <p data-i18n="br.l3d">Un espacio que alberga importantes instituciones del gobierno brasileño.
+                        </p>
+                    </div>
+                    <div class="lugar">
+                        <img src="images/rincones/palacio-del-planalto.jpg"
+                            alt="Fachada iluminada del Palacio del Planalto con sus columnas modernas y espejo de agua en Brasília"
+                            data-i18n-alt="br.l4.alt" width="1280" height="839" loading="lazy" decoding="async">
+                        <h5 data-i18n="br.l4">Palacio del Planalto</h5>
+                        <p data-i18n="br.l4d">Sede de la Presidencia de la República.</p>
+                    </div>
+                </div>
+
+                <h4 data-i18n="cultura">Cultura y tradiciones</h4>
+                <p data-i18n="br.c">Brasília reúne personas de diferentes regiones del país, por lo que su cultura
+                    refleja una gran diversidad de costumbres, gastronomía, música y tradiciones. También es un
+                    importante centro de actividades culturales y artísticas.</p>
+                <p class="lema" data-i18n="br.lema">Brasília: una ciudad donde la arquitectura y la historia construyen
+                    el futuro.</p>
+            </article>
+        </section>
+
+        <!-- SECCIÓN: CULTURA BRASILEÑA -->
+        <section id="cultura" class="cultura-section reveal">
+            <h2 data-i18n="cu.title">CULTURA BRASILEÑA</h2>
+            <h3 data-i18n="cu.h">Sabores, colores y ritmos</h3>
+            <p data-i18n="cu.p">La cultura brasileña es el resultado de una mezcla de tradiciones indígenas, africanas y
+                europeas. Esta diversidad se refleja en su comida, sus coloridas celebraciones y una música que se vive
+                en cada rincón del país.</p>
+
+            <div class="cultura-grid">
+                <div class="cultura-item">
+                    <h4 data-i18n="cu.g">Gastronomía</h4>
+                    <p data-i18n="cu.gp">La cocina brasileña es tan variada como su gente. La feijoada, un guiso de
+                        frijoles negros con carne de cerdo, se considera el plato nacional. También destacan el pão de
+                        queijo, la moqueca, el acarajé y los brigadeiros, sin olvidar la famosa caipirinha.</p>
+                </div>
+                <div class="cultura-item">
+                    <h4 data-i18n="cu.d">Desfiles</h4>
+                    <p data-i18n="cu.dp">El Carnaval de Brasil es una de las celebraciones más grandes del mundo. Las
+                        escuelas de samba desfilan con carrozas, trajes deslumbrantes y coreografías que llenan las
+                        calles de energía, especialmente en el Sambódromo de Río de Janeiro.</p>
+                </div>
+                <div class="cultura-item">
+                    <h4 data-i18n="cu.m">Música</h4>
+                    <p data-i18n="cu.mp">La música es el alma de Brasil. La samba, la bossa nova, el forró y el axé son
+                        algunos de sus ritmos más conocidos. Artistas como Tom Jobim, João Gilberto y Caetano Veloso
+                        llevaron el sonido brasileño a todo el mundo.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: CONTÁCTANOS -->
+        <section id="contactanos" class="contacto-section reveal">
+            <h2 data-i18n="co.title">CONTÁCTANOS</h2>
+            <h3 data-i18n="co.h">¿Listo para tu aventura?</h3>
+            <p data-i18n="co.p">Escríbenos si tienes preguntas, sugerencias o quieres más información sobre destinos en
+                Brasil.</p>
+
+            <form id="form-contacto" novalidate>
+                <div class="campo">
+                    <label for="nombre" data-i18n="co.nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                <div class="campo">
+                    <label for="email" data-i18n="co.email">Correo electrónico</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="campo">
+                    <label for="mensaje" data-i18n="co.mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+                </div>
+                <button type="submit" data-i18n="co.enviar">Enviar mensaje</button>
+                <p id="form-estado" class="form-estado" role="status" aria-live="polite"></p>
+            </form>
         </section>
     </main>
 
@@ -126,9 +343,10 @@
         <div class="footer-links" id="footer-links">
             <h3>Enlaces Rápidos</h3>
             <ul>
-                <li><a href="#">Inicio</a></li>
-                <li><a href="#">Cultura</a></li>
-                <li><a href="#">Contacto</a></li>
+                <li><a href="#top">Inicio</a></li>
+                <li><a href="#servicios">Rincones de Brasil</a></li>
+                <li><a href="#cultura">Cultura</a></li>
+                <li><a href="#contactanos">Contacto</a></li>
             </ul>
         </div>
 
