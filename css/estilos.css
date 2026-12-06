@@ -1,4 +1,8 @@
 /* estilos Generales */
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     margin: 0;
@@ -309,6 +313,295 @@ p {
     color: #ffffff;
 }
 
+/* =========================================================
+   ESTILOS PARA RINCONES DE BRASIL, CULTURA Y CONTACTO
+   ========================================================= */
+
+.rincones-section,
+.cultura-section,
+.contacto-section {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+.rincones-section>h2,
+.cultura-section>h2,
+.contacto-section>h2 {
+    margin-top: 20px;
+    margin-bottom: 30px;
+    font-size: 32px;
+    color: #0a4d52;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+/* Bloques de cada ciudad */
+.ciudad-bloque {
+    background-color: rgba(255, 255, 255, 0.92);
+    border-radius: 14px;
+    padding: 35px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border-left: 6px solid #3db368;
+}
+
+.ciudad-bloque h3 {
+    color: #0a4d52;
+    font-size: 24px;
+    margin-top: 0;
+    margin-bottom: 12px;
+    text-align: left;
+}
+
+.ciudad-bloque h4 {
+    color: #0a4d52;
+    font-size: 19px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.ciudad-bloque p {
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: left;
+    margin: 0 0 14px 0;
+    color: #1f2937;
+}
+
+.ciudad-bloque p.lead {
+    font-weight: bold;
+    color: #0a4d52;
+    font-size: 18px;
+}
+
+.ciudad-bloque p.lema {
+    margin-top: 20px;
+    padding: 12px 18px;
+    background-color: #e6f9ed;
+    border-radius: 8px;
+    font-style: italic;
+    font-weight: bold;
+    color: #07291c;
+}
+
+/* Grid de atractivos turísticos */
+.lugares {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin: 15px 0 25px 0;
+}
+
+.lugar {
+    display: flex;
+    flex-direction: column;
+    background-color: #f4fbfb;
+    border: 1px solid #bce6e8;
+    border-radius: 10px;
+    padding: 16px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.lugar img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.lugar:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 14px rgba(10, 77, 82, 0.12);
+}
+
+.lugar h5 {
+    margin: 0 0 8px 0;
+    font-size: 16px;
+    color: #0a4d52;
+}
+
+.lugar p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #333;
+    text-align: left;
+}
+
+/* Sección Cultura Brasileña */
+.cultura-section {
+    background-color: rgba(255, 255, 255, 0.92);
+    border-radius: 14px;
+    padding: 40px 35px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.cultura-section h3 {
+    text-align: center;
+    color: #3db368;
+    font-size: 22px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.cultura-section>p {
+    font-size: 17px;
+    line-height: 1.6;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 30px auto;
+    color: #1f2937;
+}
+
+.cultura-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.cultura-item {
+    background-color: #f4fbfb;
+    border-top: 4px solid #18e66d;
+    border-radius: 10px;
+    padding: 22px;
+}
+
+.cultura-item h4 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 19px;
+    color: #0a4d52;
+}
+
+.cultura-item p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.6;
+    text-align: left;
+    color: #333;
+}
+
+/* Sección Contáctanos y Formulario */
+.contacto-section {
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 14px;
+    padding: 40px 35px;
+    max-width: 650px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    margin-bottom: 80px;
+}
+
+.contacto-section h3 {
+    text-align: center;
+    color: #0a4d52;
+    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.contacto-section>p {
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: center;
+    margin: 0 0 25px 0;
+    color: #333;
+}
+
+#form-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+#form-contacto .campo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    text-align: left;
+}
+
+#form-contacto label {
+    font-weight: bold;
+    font-size: 15px;
+    color: #0a4d52;
+}
+
+#form-contacto input,
+#form-contacto textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    border: 1.5px solid #bce6e8;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+    color: #080808;
+    background-color: #f9fefe;
+    transition: border-color 0.3s ease;
+}
+
+#form-contacto input:focus,
+#form-contacto textarea:focus {
+    outline: none;
+    border-color: #0a4d52;
+}
+
+#form-contacto input.invalido,
+#form-contacto textarea.invalido {
+    border-color: #dc2626;
+    background-color: #fef2f2;
+}
+
+#form-contacto button[type="submit"] {
+    background-color: #18e66d;
+    color: #052e16;
+    border: none;
+    border-radius: 8px;
+    padding: 14px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    margin-top: 6px;
+}
+
+#form-contacto button[type="submit"]:hover {
+    background-color: #0a4d52;
+    color: #ffffff;
+}
+
+.form-estado {
+    font-size: 15px;
+    font-weight: bold;
+    margin: 8px 0 0 0;
+    text-align: center;
+}
+
+.form-estado.error {
+    color: #dc2626;
+}
+
+.form-estado.ok {
+    color: #15803d;
+}
+
+/* Animación Reveal al hacer scroll */
+.js .reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.js .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
 /* Footer (Actualizado de h4 a h3 para coincidir con el HTML) */
 footer {
     background-color: #0a4d52;
@@ -420,6 +713,13 @@ footer .contacto a img:hover {
 
     .tarjeta {
         width: 90%;
+    }
+
+    .ciudad-bloque,
+    .cultura-section,
+    .contacto-section {
+        padding: 22px 18px;
+        margin: 30px 12px;
     }
 
     footer {
