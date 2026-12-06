@@ -245,12 +245,16 @@ const rinconesEn = {
   'rio.p1': 'Rio de Janeiro is world-renowned for its beautiful beaches, mountains, natural landscapes and joyful atmosphere. It is a destination where nature and culture come together to offer unforgettable experiences.',
   'rio.p2': 'Among its most iconic places is Christ the Redeemer, one of the seven wonders of the modern world, located on top of Corcovado mountain. Sugarloaf Mountain also stands out, offering breathtaking views of the city.',
   'rio.l1': 'Christ the Redeemer',
+  'rio.l1.alt': 'Panoramic view of Christ the Redeemer atop Corcovado mountain, Rio de Janeiro',
   'rio.l1d': 'A symbol of Brazil and one of its best-known monuments.',
   'rio.l2': 'Copacabana Beach',
+  'rio.l2.alt': 'Aerial view of Copacabana Beach, its promenade, and blue ocean in Rio de Janeiro',
   'rio.l2d': 'Famous for its sand, its seaside promenade and its lively tourist atmosphere.',
   'rio.l3': 'Sugarloaf Mountain',
+  'rio.l3.alt': 'Cable car heading up Sugarloaf Mountain at sunset over the bay of Rio de Janeiro',
   'rio.l3d': 'A mountain that offers a beautiful panoramic view.',
   'rio.l4': 'Selarón Steps',
+  'rio.l4.alt': 'Selarón Steps decorated with colorful tiles and mosaics in Rio de Janeiro',
   'rio.l4d': 'A colorful work of art decorated with thousands of tiles.',
   'rio.c': 'Rio de Janeiro is famous for its Carnival celebrations, its samba schools and its traditional music. Joy, dance and color are part of the identity of this marvelous city.',
   'rio.lema': 'Rio de Janeiro: a place where nature, music and joy come together.',
@@ -260,12 +264,16 @@ const rinconesEn = {
   'sp.p1': 'São Paulo is the most populous city in Brazil and one of the most important economic and cultural centers in Latin America. It is known for its huge buildings, cultural spaces, museums and gastronomic diversity.',
   'sp.p2': 'This city represents a mix of cultures and traditions from different parts of the world, making it a place full of contrasts and experiences.',
   'sp.l1': 'Paulista Avenue',
+  'sp.l1.alt': 'View of Paulista Avenue lined with skyscrapers and buildings in São Paulo',
   'sp.l1d': 'One of the most important avenues in the city, surrounded by buildings, museums and cultural centers.',
   'sp.l2': 'Ibirapuera Park',
+  'sp.l2.alt': 'Lake with fountains and green areas in Ibirapuera Park, São Paulo',
   'sp.l2d': 'A natural space ideal for enjoying outdoor activities.',
   'sp.l3': 'São Paulo Museum of Art (MASP)',
+  'sp.l3.alt': 'São Paulo Museum of Art (MASP) building with its iconic red pillars',
   'sp.l3d': 'Renowned for its architecture and its important art collections.',
   'sp.l4': 'Beco do Batman',
+  'sp.l4.alt': 'Cobblestone alley of Beco do Batman covered in colorful street art murals in São Paulo',
   'sp.l4d': 'Famous for its colorful murals and street art.',
   'sp.c': 'São Paulo has a great cultural richness. Its cuisine includes dishes from different regions of Brazil and the world. It is also known for its festivals, art exhibitions, theaters and musical expressions.',
   'sp.lema': 'São Paulo: a city where every corner tells a different story.',
@@ -275,12 +283,16 @@ const rinconesEn = {
   'br.p1': 'Brasília is the capital of Brazil, inaugurated on April 21, 1960. It is known for its modern architecture, wide avenues and unique urban design.',
   'br.p2': 'The city was designed by urban planner Lúcio Costa and features important architectural works by the renowned architect Oscar Niemeyer. Its design is so special that it was declared a UNESCO World Heritage Site in 1987.',
   'br.l1': 'Metropolitan Cathedral of Brasília',
+  'br.l1.alt': 'Metropolitan Cathedral of Brasília with its white columns and blue stained glass reflected in water',
   'br.l1d': 'An impressive building with modern and original architecture.',
   'br.l2': 'National Congress',
+  'br.l2.alt': 'Aerial view of the National Congress of Brazil with its twin towers and domes in Brasília',
   'br.l2d': 'One of the most representative buildings in the country.',
   'br.l3': 'Three Powers Plaza',
+  'br.l3.alt': 'The Candangos sculpture in Three Powers Plaza in front of the Planalto Palace in Brasília',
   'br.l3d': 'A space that houses important institutions of the Brazilian government.',
   'br.l4': 'Planalto Palace',
+  'br.l4.alt': 'Illuminated facade of the Planalto Palace with its modernist columns and reflecting pool in Brasília',
   'br.l4d': 'Seat of the Presidency of the Republic.',
   'br.c': 'Brasília brings together people from different regions of the country, so its culture reflects a great diversity of customs, cuisine, music and traditions. It is also an important center of cultural and artistic activities.',
   'br.lema': 'Brasília: a city where architecture and history build the future.',
@@ -316,6 +328,9 @@ const rinconesEs = {};
 document.querySelectorAll('[data-i18n]').forEach(el => {
   rinconesEs[el.dataset.i18n] = el.textContent;
 });
+document.querySelectorAll('[data-i18n-alt]').forEach(el => {
+  rinconesEs[el.dataset.i18nAlt] = el.alt;
+});
 
 function traducirRincones(lenguage) {
   idiomaActual = lenguage === 'en' ? 'en' : 'es';
@@ -327,6 +342,10 @@ function traducirRincones(lenguage) {
   document.querySelectorAll('[data-i18n]').forEach(el => {
     const texto = textos[el.dataset.i18n];
     if (texto) el.textContent = texto;
+  });
+  document.querySelectorAll('[data-i18n-alt]').forEach(el => {
+    const texto = textos[el.dataset.i18nAlt];
+    if (texto) el.alt = texto;
   });
 }
 
